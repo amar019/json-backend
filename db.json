@@ -1,0 +1,109 @@
+{
+   "trainer": [
+   
+    {
+      "id": "9ed1",
+      "username": "amar",
+      "email": "amarkaygude09@gmail.com",
+      "mobile": "7744949305",
+      "password": "12345"
+    },
+    {
+      "id": "2aeb",
+      "username": "test",
+      "email": "test@gmail",
+      "mobile": "4545454545",
+      "password": "12345"
+    }
+   
+  ]
+
+  ,
+  
+  "student": [
+   
+    {"name":"Aditya Kulkarni","email":"aditya.kulkarni@example.com","gender":"Male","address":"Delhi, India","skills":"Java","qualification":"BE Computer Engineering","subject":"Java","contact":"9876543210","project":"Online Course Platform","id":"java001"},
+    {"name":"Kunal Shah","email":"kunal.shah@example.com","gender":"Male","address":"Ahmedabad, India","skills":"Java","qualification":"BE Mechanical","subject":"Java","contact":"9665544332","project":"Hospital Management System","id":"java002"},
+    {"name":"Shreyas Kulkarni","email":"shreyas.kulkarni@example.com","gender":"Male","address":"Jamnagar, India","skills":"Java","qualification":"BTech Mechanical","subject":"Java","contact":"8999776655","project":"Online Quiz System","id":"java003"},
+    {"name":"Rohit Sharma","email":"rohit.sharma@example.com","gender":"Male","address":"Mumbai, India","skills":"Java","qualification":"BTech CSE","subject":"Java","contact":"9123456781","project":"E-Learning Portal","id":"java004"},
+    {"name":"Vikas Patil","email":"vikas.patil@example.com","gender":"Male","address":"Pune, India","skills":"Java","qualification":"BE IT","subject":"Java","contact":"9012345671","project":"Library Management System","id":"java005"},
+    {"name":"Siddharth Mehta","email":"siddharth.mehta@example.com","gender":"Male","address":"Delhi, India","skills":"Java","qualification":"BTech IT","subject":"Java","contact":"9876123456","project":"Online Banking System","id":"java006"},
+    {"name":"Aman Verma","email":"aman.verma@example.com","gender":"Male","address":"Noida, India","skills":"Java","qualification":"BE CSE","subject":"Java","contact":"9988771122","project":"Employee Payroll System","id":"java007"},
+    {"name":"Naman Gupta","email":"naman.gupta@example.com","gender":"Male","address":"Jaipur, India","skills":"Java","qualification":"BTech IT","subject":"Java","contact":"9122334455","project":"Ticket Booking System","id":"java008"},
+    {"name":"Ankit Sharma","email":"ankit.sharma@example.com","gender":"Male","address":"Chennai, India","skills":"Java","qualification":"BE Computer Science","subject":"Java","contact":"9001122334","project":"Inventory Management","id":"java009"},
+    {"name":"Raghav Joshi","email":"raghav.joshi@example.com","gender":"Male","address":"Bangalore, India","skills":"Java","qualification":"BTech IT","subject":"Java","contact":"9876655443","project":"Hospital Appointment System","id":"java010"},
+    {"name":"Harshad Rao","email":"harshad.rao@example.com","gender":"Male","address":"Hyderabad, India","skills":"Java","qualification":"BTech CSE","subject":"Java","contact":"9011223344","project":"College Management System","id":"java011"},
+    {"name":"Pranav Singh","email":"pranav.singh@example.com","gender":"Male","address":"Lucknow, India","skills":"Java","qualification":"BE IT","subject":"Java","contact":"9887766554","project":"Hotel Reservation System","id":"java012"},
+    {"name":"Tushar Deshmukh","email":"tushar.deshmukh@example.com","gender":"Male","address":"Aurangabad, India","skills":"Java","qualification":"BTech CSE","subject":"Java","contact":"9003344556","project":"Online Shopping Portal","id":"java013"},
+    {"name":"Sanjay Patil","email":"sanjay.patil@example.com","gender":"Male","address":"Nagpur, India","skills":"Java","qualification":"BE IT","subject":"Java","contact":"9123445566","project":"Online Food Delivery","id":"java014"},
+    {"name":"Abhishek Jain","email":"abhishek.jain@example.com","gender":"Male","address":"Indore, India","skills":"Java","qualification":"BTech IT","subject":"Java","contact":"9877665544","project":"Event Management System","id":"java015"},
+
+   
+    {"name":"Sarthak Deshmukh","email":"sarthak.deshmukh@example.com","gender":"Male","address":"Mumbai, India","skills":"Python","qualification":"BTech IT","subject":"Python","contact":"9876501234","project":"Smart Parking System","id":"py001"},
+    {"name":"Nikhil Reddy","email":"nikhil.reddy@example.com","gender":"Male","address":"Bangalore, India","skills":"Python","qualification":"BTech CSE","subject":"Python","contact":"9123098745","project":"Chat Application","id":"py002"},
+    {"name":"Arun Kumar","email":"arun.kumar@example.com","gender":"Male","address":"Uttar Pradesh, India","skills":"Python","qualification":"BSc Physics","subject":"Python","contact":"9332211009","project":"Weather Prediction Model","id":"py003"},
+    {"name":"Anuj Singh","email":"anuj.singh@example.com","gender":"Male","address":"Delhi, India","skills":"Python","qualification":"BE IT","subject":"Python","contact":"9001123344","project":"Face Recognition System","id":"py004"},
+    {"name":"Rahul Verma","email":"rahul.verma@example.com","gender":"Male","address":"Noida, India","skills":"Python","qualification":"BTech CSE","subject":"Python","contact":"9876612345","project":"Chatbot System","id":"py005"},
+    {"name":"Vivek Sharma","email":"vivek.sharma@example.com","gender":"Male","address":"Jaipur, India","skills":"Python","qualification":"BTech IT","subject":"Python","contact":"9011223344","project":"Data Analysis Tool","id":"py006"},
+    {"name":"Manoj Kumar","email":"manoj.kumar@example.com","gender":"Male","address":"Lucknow, India","skills":"Python","qualification":"BE CSE","subject":"Python","contact":"9122334455","project":"Stock Prediction System","id":"py007"},
+    {"name":"Animesh Gupta","email":"animesh.gupta@example.com","gender":"Male","address":"Pune, India","skills":"Python","qualification":"BTech IT","subject":"Python","contact":"9003344556","project":"E-Commerce Analytics","id":"py008"},
+    {"name":"Ritesh Sharma","email":"ritesh.sharma@example.com","gender":"Male","address":"Mumbai, India","skills":"Python","qualification":"BSc IT","subject":"Python","contact":"9877654321","project":"Weather Forecasting","id":"py009"},
+    {"name":"Amit Singh","email":"amit.singh@example.com","gender":"Male","address":"Delhi, India","skills":"Python","qualification":"BE CSE","subject":"Python","contact":"9009988776","project":"Text Summarizer","id":"py010"},
+    {"name":"Saurabh Verma","email":"saurabh.verma@example.com","gender":"Male","address":"Bangalore, India","skills":"Python","qualification":"BTech IT","subject":"Python","contact":"9122336677","project":"Image Classification","id":"py011"},
+    {"name":"Pranay Rathi","email":"pranay.rathi@example.com","gender":"Male","address":"Hyderabad, India","skills":"Python","qualification":"BE IT","subject":"Python","contact":"9001123456","project":"OCR System","id":"py012"},
+    {"name":"Harshit Jain","email":"harshit.jain@example.com","gender":"Male","address":"Chennai, India","skills":"Python","qualification":"BTech IT","subject":"Python","contact":"9876001122","project":"Language Translator","id":"py013"},
+    {"name":"Yash Mehta","email":"yash.mehta@example.com","gender":"Male","address":"Pune, India","skills":"Python","qualification":"BTech CSE","subject":"Python","contact":"9002233445","project":"Stock Market Predictor","id":"py014"},
+    {"name":"Raghav Singh","email":"raghav.singh@example.com","gender":"Male","address":"Delhi, India","skills":"Python","qualification":"BE IT","subject":"Python","contact":"9112233445","project":"Smart Home System","id":"py015"},
+
+    {"name":"Rohan Patil","email":"rohan.patil@example.com","gender":"Male","address":"Ranchi, India","skills":"SQL","qualification":"BSc Computer Science","subject":"SQL","contact":"9123456780","project":"Student Analytics Dashboard","id":"sql001"},
+    {"name":"Gaurav Singh","email":"gaurav.singh@example.com","gender":"Male","address":"Punjab, India","skills":"SQL","qualification":"BCA","subject":"SQL","contact":"9876123450","project":"Attendance Tracking System","id":"sql002"},
+    {"name":"Ritesh Choudhary","email":"ritesh.choudhary@example.com","gender":"Male","address":"Haryana, India","skills":"SQL","qualification":"BA","subject":"SQL","contact":"9556677880","project":"Inventory Control System","id":"sql003"},
+    {"name":"Aman Kumar","email":"aman.kumar@example.com","gender":"Male","address":"Delhi, India","skills":"SQL","qualification":"BE IT","subject":"SQL","contact":"9876001122","project":"Employee Database","id":"sql004"},
+    {"name":"Siddharth Jain","email":"siddharth.jain@example.com","gender":"Male","address":"Mumbai, India","skills":"SQL","qualification":"BTech CSE","subject":"SQL","contact":"9009988776","project":"Sales Management","id":"sql005"},
+    {"name":"Ankit Verma","email":"ankit.verma@example.com","gender":"Male","address":"Pune, India","skills":"SQL","qualification":"BTech IT","subject":"SQL","contact":"9112233445","project":"Library Database","id":"sql006"},
+    {"name":"Vivek Rathi","email":"vivek.rathi@example.com","gender":"Male","address":"Noida, India","skills":"SQL","qualification":"BSc IT","subject":"SQL","contact":"9003344557","project":"Hospital Database","id":"sql007"},
+    {"name":"Rohan Gupta","email":"rohan.gupta@example.com","gender":"Male","address":"Delhi, India","skills":"SQL","qualification":"BTech IT","subject":"SQL","contact":"9877654323","project":"Inventory System","id":"sql008"},
+    {"name":"Pranav Joshi","email":"pranav.joshi@example.com","gender":"Male","address":"Bangalore, India","skills":"SQL","qualification":"BE IT","subject":"SQL","contact":"9001122110","project":"Customer Management","id":"sql009"},
+    {"name":"Harshit Mehta","email":"harshit.mehta@example.com","gender":"Male","address":"Jaipur, India","skills":"SQL","qualification":"BTech IT","subject":"SQL","contact":"9876001123","project":"Banking Database","id":"sql010"},
+    {"name":"Ritik Sharma","email":"ritik.sharma@example.com","gender":"Male","address":"Lucknow, India","skills":"SQL","qualification":"BTech CSE","subject":"SQL","contact":"9001123344","project":"Sales Analytics","id":"sql011"},
+    {"name":"Amit Verma","email":"amit.verma@example.com","gender":"Male","address":"Delhi, India","skills":"SQL","qualification":"BTech IT","subject":"SQL","contact":"9002233445","project":"Finance DB","id":"sql012"},
+    {"name":"Saurabh Jain","email":"saurabh.jain@example.com","gender":"Male","address":"Mumbai, India","skills":"SQL","qualification":"BE IT","subject":"SQL","contact":"9881122334","project":"Retail Database","id":"sql013"},
+    {"name":"Anurag Mehta","email":"anurag.mehta@example.com","gender":"Male","address":"Pune, India","skills":"SQL","qualification":"BTech IT","subject":"SQL","contact":"9112233446","project":"Student DB","id":"sql014"},
+    {"name":"Nitesh Rathi","email":"nitesh.rathi@example.com","gender":"Male","address":"Bangalore, India","skills":"SQL","qualification":"BTech IT","subject":"SQL","contact":"9003344558","project":"E-commerce DB","id":"sql015"},
+
+  
+    {"name":"Omkar Jadhav","email":"omkar.jadhav@example.com","gender":"Male","address":"Mumbai, India","skills":"Web","qualification":"BE Electronics","subject":"Web","contact":"9001234567","project":"E-Commerce Website","id":"web001"},
+    {"name":"Manish Yadav","email":"manish.yadav@example.com","gender":"Male","address":"Mumbai, India","skills":"Web","qualification":"BE IT","subject":"Web","contact":"9012345678","project":"Portfolio Builder","id":"web002"},
+    {"name":"Amit Kharat","email":"amit.kharat@example.com","gender":"Male","address":"Meerut, India","skills":"Web","qualification":"BCA","subject":"Web","contact":"9871002003","project":"Restaurant Website","id":"web003"},
+    {"name":"Rohit Jain","email":"rohit.jain@example.com","gender":"Male","address":"Delhi, India","skills":"Web","qualification":"BE IT","subject":"Web","contact":"9876123450","project":"Blog Platform","id":"web004"},
+    {"name":"Siddharth Sharma","email":"siddharth.sharma@example.com","gender":"Male","address":"Pune, India","skills":"Web","qualification":"BTech IT","subject":"Web","contact":"9001122334","project":"News Portal","id":"web005"},
+    {"name":"Vivek Mehta","email":"vivek.mehta@example.com","gender":"Male","address":"Mumbai, India","skills":"Web","qualification":"BTech IT","subject":"Web","contact":"9122334455","project":"Travel Agency Website","id":"web006"},
+    {"name":"Raghav Singh","email":"raghav.singh@example.com","gender":"Male","address":"Delhi, India","skills":"Web","qualification":"BTech IT","subject":"Web","contact":"9009988776","project":"Portfolio Website","id":"web007"},
+    {"name":"Ankit Rathi","email":"ankit.rathi@example.com","gender":"Male","address":"Noida, India","skills":"Web","qualification":"BE IT","subject":"Web","contact":"9876001122","project":"E-learning Site","id":"web008"},
+    {"name":"Harshit Verma","email":"harshit.verma@example.com","gender":"Male","address":"Jaipur, India","skills":"Web","qualification":"BTech IT","subject":"Web","contact":"9002233445","project":"Food Delivery WebApp","id":"web009"},
+    {"name":"Ritik Mehta","email":"ritik.mehta@example.com","gender":"Male","address":"Lucknow, India","skills":"Web","qualification":"BE IT","subject":"Web","contact":"9112233445","project":"Portfolio Builder","id":"web010"},
+    {"name":"Nikhil Sharma","email":"nikhil.sharma@example.com","gender":"Male","address":"Bangalore, India","skills":"Web","qualification":"BTech IT","subject":"Web","contact":"9881122334","project":"Online Store","id":"web011"},
+    {"name":"Aakash Rathi","email":"aakash.rathi@example.com","gender":"Male","address":"Delhi, India","skills":"Web","qualification":"BTech IT","subject":"Web","contact":"9003344557","project":"Travel Booking","id":"web012"},
+    {"name":"Pranav Verma","email":"pranav.verma@example.com","gender":"Male","address":"Mumbai, India","skills":"Web","qualification":"BTech IT","subject":"Web","contact":"9877654323","project":"Blog Site","id":"web013"},
+    {"name":"Saurabh Joshi","email":"saurabh.joshi@example.com","gender":"Male","address":"Pune, India","skills":"Web","qualification":"BE IT","subject":"Web","contact":"9001122110","project":"Event Management Website","id":"web014"},
+    {"name":"Anurag Sharma","email":"anurag.sharma@example.com","gender":"Male","address":"Noida, India","skills":"Web","qualification":"BTech IT","subject":"Web","contact":"9112233446","project":"Portfolio WebApp","id":"web015"},
+
+   
+    {"name":"Pratik Pawar","email":"pratik.pawar@example.com","gender":"Male","address":"Gujarat, India","skills":"Testing","qualification":"BCA","subject":"Testing","contact":"9988776655","project":"Bug Tracking System","id":"test001"},
+    {"name":"Aniket More","email":"aniket.more@example.com","gender":"Male","address":"Uttarakhand, India","skills":"Testing","qualification":"BSc IT","subject":"Testing","contact":"9900112233","project":"Automation Testing Tool","id":"test002"},
+    {"name":"Ritik Shinde","email":"ritik.shinde@example.com","gender":"Male","address":"Patna, India","skills":"Testing","qualification":"BTech","subject":"Testing","contact":"9090901234","project":"API Testing Suite","id":"test003"},
+    {"name":"Saurabh Patil","email":"saurabh.patil@example.com","gender":"Male","address":"Mumbai, India","skills":"Testing","qualification":"BE IT","subject":"Testing","contact":"9001122334","project":"Test Management Tool","id":"test004"},
+    {"name":"Amit Sharma","email":"amit.sharma@example.com","gender":"Male","address":"Delhi, India","skills":"Testing","qualification":"BTech IT","subject":"Testing","contact":"9876001122","project":"UI Testing Suite","id":"test005"},
+    {"name":"Rohan Verma","email":"rohan.verma@example.com","gender":"Male","address":"Noida, India","skills":"Testing","qualification":"BE IT","subject":"Testing","contact":"9002233445","project":"Performance Testing Tool","id":"test006"},
+    {"name":"Harshit Mehta","email":"harshit.mehta@example.com","gender":"Male","address":"Pune, India","skills":"Testing","qualification":"BTech IT","subject":"Testing","contact":"9112233445","project":"Load Testing Tool","id":"test007"},
+    {"name":"Vivek Sharma","email":"vivek.sharma@example.com","gender":"Male","address":"Bangalore, India","skills":"Testing","qualification":"BE IT","subject":"Testing","contact":"9881122334","project":"Security Testing Suite","id":"test008"},
+    {"name":"Ankit Rathi","email":"ankit.rathi@example.com","gender":"Male","address":"Delhi, India","skills":"Testing","qualification":"BTech IT","subject":"Testing","contact":"9003344557","project":"Regression Testing Tool","id":"test009"},
+    {"name":"Pranav Joshi","email":"pranav.joshi@example.com","gender":"Male","address":"Mumbai, India","skills":"Testing","qualification":"BE IT","subject":"Testing","contact":"9877654323","project":"Test Automation Framework","id":"test010"},
+    {"name":"Raghav Sharma","email":"raghav.sharma@example.com","gender":"Male","address":"Pune, India","skills":"Testing","qualification":"BTech IT","subject":"Testing","contact":"9001122110","project":"Functional Testing Suite","id":"test011"},
+    {"name":"Deepak Rathi","email":"deepak.rathi@example.com","gender":"Male","address":"Noida, India","skills":"Testing","qualification":"BTech IT","subject":"Testing","contact":"9112233446","project":"Mobile Testing Tool","id":"test012"},
+    {"name":"Aakash Sharma","email":"aakash.sharma@example.com","gender":"Male","address":"Delhi, India","skills":"Testing","qualification":"BE IT","subject":"Testing","contact":"9876001123","project":"Integration Testing Tool","id":"test013"},
+    {"name":"Siddharth Rathi","email":"siddharth.rathi@example.com","gender":"Male","address":"Mumbai, India","skills":"Testing","qualification":"BTech IT","subject":"Testing","contact":"9003344558","project":"Database Testing Tool","id":"test014"},
+    {"name":"Rohit Mehta","email":"rohit.mehta@example.com","gender":"Male","address":"Pune, India","skills":"Testing","qualification":"BTech IT","subject":"Testing","contact":"9112233447","project":"API Automation Tool","id":"test015"}
+  ]
+}
+

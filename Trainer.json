@@ -1,0 +1,20 @@
+{
+  "trainer": [
+   
+    {
+      "id": "9ed1",
+      "username": "amar",
+      "email": "amarkaygude09@gmail.com",
+      "mobile": "7744949305",
+      "password": "12345"
+    },
+    {
+      "id": "2aeb",
+      "username": "test",
+      "email": "test@gmail",
+      "mobile": "4545454545",
+      "password": "12345"
+    }
+   
+  ]
+}
